@@ -1,0 +1,568 @@
+
+/* =====================================
+   BIRTHDAY WEBSITE - GLOBAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'DM Sans', sans-serif;
+    color: #51445d;
+
+    background:
+        radial-gradient(circle, rgba(222, 174, 194, 0.22) 1px, transparent 1.5px),
+        linear-gradient(120deg, #fcebef, #f4eafa);
+
+    background-size: 24px 24px, cover;
+}
+
+button,
+a {
+    font-family: inherit;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* =====================================
+   MAIN LAYOUT
+===================================== */
+
+.page-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 35px 20px 40px;
+    position: relative;
+}
+
+/* =====================================
+   DECORATIVE FLOWERS
+===================================== */
+
+.flower {
+    position: absolute;
+    font-size: 43px;
+    z-index: 2;
+    pointer-events: none;
+    animation: flowerFloat 4s ease-in-out infinite;
+}
+
+.flower-left {
+    top: 5px;
+    left: 10px;
+}
+
+.flower-right {
+    top: 5px;
+    right: 10px;
+    animation-delay: 1s;
+}
+
+@keyframes flowerFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* =====================================
+   BIRTHDAY CARD
+===================================== */
+
+.birthday-card {
+    background: rgba(255, 255, 255, 0.96);
+
+    border: 1px solid #f0dce7;
+    border-bottom: 5px solid #ead7e4;
+
+    border-radius: 35px;
+    padding: 65px 55px 40px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 35px rgba(126, 84, 113, 0.08);
+}
+
+/* =====================================
+   PIXEL MASCOT
+===================================== */
+
+.mascot-container {
+    margin-bottom: 25px;
+}
+
+.mascot-circle {
+    width: 130px;
+    height: 130px;
+
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    border: 5px solid #f2dce8;
+    outline: 2px solid #e9c8d8;
+    outline-offset: 5px;
+
+    background: #fff7f5;
+
+    box-shadow: 0 8px 20px rgba(210, 157, 185, 0.16);
+}
+
+.pixel-mascot {
+    font-size: 72px;
+    image-rendering: pixelated;
+}
+
+/* =====================================
+   INTRODUCTION
+===================================== */
+
+.intro-label {
+    display: inline-block;
+
+    padding: 9px 20px;
+
+    border-radius: 30px;
+
+    background: #fff7f0;
+
+    color: #b57d91;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.intro-label span {
+    color: #d78fa5;
+}
+
+.birthday-card h1 {
+    margin-top: 22px;
+
+    font-family: 'Playfair Display', serif;
+
+    font-size: clamp(32px, 6vw, 44px);
+
+    color: #4e405b;
+}
+
+.her-name {
+    margin-top: 8px;
+
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 34px;
+
+    color: #d28ba1;
+}
+
+/* =====================================
+   FLOWER DIVIDER
+===================================== */
+
+.flower-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+
+    margin: 30px auto;
+
+    color: #d48da5;
+}
+
+.flower-divider span {
+    width: 150px;
+
+    border-top: 2px dashed #c9b4d2;
+}
+
+/* =====================================
+   OPENING MESSAGE
+===================================== */
+
+.opening-message {
+    max-width: 600px;
+
+    margin: 0 auto 25px;
+
+    color: #81758b;
+
+    font-size: 17px;
+    line-height: 1.9;
+
+    white-space: pre-line;
+}
+
+/* =====================================
+   MUSIC PLAYER
+===================================== */
+
+.music-player {
+    width: 100%;
+    max-width: 540px;
+
+    margin: 25px auto 15px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 20px;
+
+    background: #ffffff;
+
+    border-radius: 22px;
+
+    box-shadow: 0 8px 25px rgba(120, 87, 117, 0.08);
+}
+
+.music-cover {
+    flex-shrink: 0;
+
+    width: 75px;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #fff2f5;
+
+    font-size: 38px;
+}
+
+.music-details {
+    flex: 1;
+    min-width: 0;
+
+    text-align: left;
+}
+
+.music-details h3 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: 18px;
+
+    color: #51445d;
+}
+
+.music-details p {
+    margin-top: 3px;
+
+    color: #b57d91;
+
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.progress-container {
+    height: 7px;
+
+    margin-top: 13px;
+
+    background: #f6dfe8;
+
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+
+    background: #d68ba4;
+
+    border-radius: 20px;
+
+    transition: width 0.1s linear;
+}
+
+.music-time {
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 5px;
+
+    color: #aaa0ae;
+
+    font-size: 11px;
+}
+
+.play-button {
+    flex-shrink: 0;
+
+    width: 52px;
+    height: 52px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #e7a1b6;
+    color: white;
+
+    font-size: 19px;
+
+    box-shadow: 0 5px 0 #c77f99;
+
+    transition: 0.2s;
+}
+
+.play-button:hover {
+    background: #d98da8;
+}
+
+.play-button:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #c77f99;
+}
+
+.play-button:focus-visible,
+.album-button:focus-visible {
+    outline: 3px solid #a96e8d;
+    outline-offset: 5px;
+}
+
+.music-caption {
+    max-width: 460px;
+
+    margin: 20px auto 0;
+
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.8;
+
+    color: #92738e;
+}
+
+/* =====================================
+   ALBUM NAVIGATION BUTTON
+===================================== */
+
+.album-button {
+    display: block;
+
+    width: fit-content;
+
+    margin: 35px auto 0;
+
+    padding: 20px 35px;
+
+    border: none;
+    border-radius: 40px;
+
+    background: #df9aaf;
+    color: white;
+
+    text-decoration: none;
+    text-align: center;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    box-shadow: 0 6px 0 #bc778f;
+
+    transition: 0.2s;
+}
+
+.album-button:hover {
+    background: #d889a3;
+    transform: translateY(-2px);
+}
+
+.album-button:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #bc778f;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    margin-top: 45px;
+
+    text-align: center;
+
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 19px;
+
+    color: #a7839a;
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 600px) {
+
+    .page-container {
+        padding: 30px 12px 35px;
+    }
+
+    .birthday-card {
+        padding: 48px 18px 30px;
+        border-radius: 27px;
+    }
+
+    .flower {
+        font-size: 29px;
+    }
+
+    .flower-left {
+        left: 0;
+        top: 0;
+    }
+
+    .flower-right {
+        right: 0;
+        top: 0;
+    }
+
+    .mascot-circle {
+        width: 110px;
+        height: 110px;
+    }
+
+    .pixel-mascot {
+        font-size: 60px;
+    }
+
+    .birthday-card h1 {
+        font-size: 34px;
+    }
+
+    .her-name {
+        font-size: 30px;
+    }
+
+    .flower-divider {
+        margin: 23px auto;
+        gap: 10px;
+    }
+
+    .flower-divider span {
+        width: 85px;
+    }
+
+    .opening-message {
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .music-player {
+        gap: 10px;
+        padding: 13px;
+    }
+
+    .music-cover {
+        width: 53px;
+        height: 53px;
+        font-size: 27px;
+    }
+
+    .music-details h3 {
+        font-size: 14px;
+    }
+
+    .music-details p {
+        font-size: 9px;
+    }
+
+    .play-button {
+        width: 43px;
+        height: 43px;
+        font-size: 16px;
+    }
+
+    .music-caption {
+        font-size: 17px;
+    }
+
+    .album-button {
+        margin-top: 30px;
+        padding: 17px 28px;
+        font-size: 11px;
+    }
+
+    footer {
+        margin-top: 35px;
+        font-size: 17px;
+    }
+}
+
+/* =====================================
+   SMALL PHONE SCREENS
+===================================== */
+
+@media (max-width: 360px) {
+
+    .birthday-card {
+        padding: 42px 13px 25px;
+    }
+
+    .birthday-card h1 {
+        font-size: 29px;
+    }
+
+    .her-name {
+        font-size: 27px;
+    }
+
+    .music-player {
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .music-cover {
+        width: 45px;
+        height: 45px;
+        font-size: 23px;
+    }
+
+    .play-button {
+        width: 39px;
+        height: 39px;
+    }
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}

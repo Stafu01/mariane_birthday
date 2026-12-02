@@ -1,0 +1,481 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    padding: 35px 18px;
+
+    font-family: 'DM Sans', sans-serif;
+    color: #51445d;
+
+    background:
+        radial-gradient(circle, rgba(222, 174, 194, 0.22) 1px, transparent 1px),
+        linear-gradient(135deg, #fcecf2, #f7edf8);
+
+    background-size: 22px 22px, cover;
+}
+
+.page-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.page-navigation {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto 40px;
+    padding: 7px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid #f0dce7;
+    border-radius: 40px;
+
+    box-shadow: 0 5px 18px rgba(145, 94, 116, 0.07);
+}
+
+.nav-link {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 8px;
+
+    border-radius: 30px;
+
+    color: #98788b;
+    text-decoration: none;
+    text-align: center;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    transition: 0.3s ease;
+}
+
+.nav-link:hover {
+    background: #f9e8ef;
+    color: #a66d83;
+}
+
+.nav-link.active {
+    background: #b77d95;
+    color: white;
+    box-shadow: 0 3px 8px rgba(183, 125, 149, 0.2);
+}
+
+.album-header {
+    margin: 30px auto 55px;
+    text-align: center;
+}
+
+.eyebrow {
+    margin-bottom: 10px;
+
+    color: #b77d95;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.album-header h1,
+.letter-paper h2 {
+    color: #a66d83;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(38px, 8vw, 55px);
+    font-weight: 600;
+}
+
+.header-description {
+    margin-top: 12px;
+    color: #98788b;
+    font-size: 14px;
+}
+
+.memory-timeline {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 10px 0;
+}
+
+.memory-timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+
+    width: 2px;
+    background: #e7c6d5;
+
+    transform: translateX(-50%);
+}
+
+.memory-item {
+    position: relative;
+    width: 50%;
+    margin-bottom: 45px;
+    padding: 0 30px;
+}
+
+.memory-item:nth-child(odd) {
+    left: 0;
+    text-align: right;
+}
+
+.memory-item:nth-child(even) {
+    left: 50%;
+    text-align: left;
+}
+
+.memory-item::before {
+    content: "♡";
+    position: absolute;
+    top: 18px;
+
+    color: #b77d95;
+    font-size: 22px;
+    z-index: 2;
+}
+
+.memory-item:nth-child(odd)::before {
+    right: -12px;
+}
+
+.memory-item:nth-child(even)::before {
+    left: -12px;
+}
+
+.memory-image {
+    padding: 8px;
+
+    background: white;
+    border-radius: 16px;
+
+    box-shadow: 0 8px 25px rgba(145, 94, 116, 0.12);
+}
+
+.memory-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+
+    border-radius: 10px;
+}
+
+.memory-content {
+    padding: 15px 5px 0;
+}
+
+.memory-content h2 {
+    margin-bottom: 6px;
+
+    color: #a66d83;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.memory-content p {
+    color: #8d7886;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.album-ending {
+    margin: 45px auto 65px;
+    text-align: center;
+}
+
+.album-ending p {
+    margin-bottom: 9px;
+    color: #98788b;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.album-ending h2 {
+    margin-top: 20px;
+    color: #a66d83;
+    font-family: 'Parisienne', cursive;
+    font-size: 34px;
+    font-weight: 400;
+}
+
+.section-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    margin: 35px auto;
+    color: #b77d95;
+    font-size: 23px;
+}
+
+.section-divider::before,
+.section-divider::after {
+    content: "";
+    width: 75px;
+    height: 1px;
+    background: #e7c6d5;
+}
+
+.little-things-section {
+    max-width: 500px;
+    margin: 0 auto 70px;
+    padding: 30px 22px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid #f0dce7;
+    border-radius: 22px;
+
+    box-shadow: 0 8px 25px rgba(145, 94, 116, 0.08);
+}
+
+.little-things-section h2 {
+    margin-bottom: 5px;
+
+    color: #a66d83;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+}
+
+.song-description {
+    margin-bottom: 22px;
+    color: #98788b;
+    font-size: 12px;
+}
+
+.little-things-player {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    max-width: 370px;
+    margin: 0 auto;
+    padding: 15px;
+
+    background: #fff9fc;
+    border: 1px solid #f0dce7;
+    border-radius: 16px;
+}
+
+.music-play-button {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #b77d95;
+    color: white;
+    font-size: 18px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.music-play-button:hover {
+    background: #a66d83;
+    transform: scale(1.05);
+}
+
+.music-information {
+    flex: 1;
+    min-width: 0;
+}
+
+.music-progress-container {
+    width: 100%;
+    height: 5px;
+    overflow: hidden;
+
+    background: #f1dfe8;
+    border-radius: 10px;
+}
+
+.music-progress-bar {
+    width: 0%;
+    height: 100%;
+
+    background: #b77d95;
+    border-radius: 10px;
+}
+
+.music-time {
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 7px;
+    color: #a18a98;
+    font-size: 10px;
+}
+
+.song-note {
+    margin-top: 20px;
+    color: #98788b;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    font-style: italic;
+}
+
+.letter-section {
+    max-width: 650px;
+    margin: 0 auto;
+    scroll-margin-top: 25px;
+}
+
+.letter-paper {
+    position: relative;
+    padding: 45px 40px;
+
+    background: #fffaf3;
+    border: 1px solid #f0e4d8;
+    border-radius: 8px;
+
+    box-shadow: 0 12px 35px rgba(120, 89, 92, 0.12);
+}
+
+.letter-date {
+    margin-bottom: 25px;
+    color: #a18a98;
+    font-size: 12px;
+    text-align: right;
+}
+
+.letter-paper h2 {
+    margin-bottom: 30px;
+    font-size: 38px;
+    text-align: center;
+}
+
+.letter-content {
+    color: #725d68;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+.letter-content p {
+    margin-bottom: 19px;
+}
+
+.letter-signature {
+    margin-top: 35px;
+    color: #98788b;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    text-align: right;
+}
+
+.letter-signature h3 {
+    margin-top: 7px;
+    color: #a66d83;
+    font-family: 'Parisienne', cursive;
+    font-size: 31px;
+    font-weight: 400;
+}
+
+.album-footer {
+    margin: 60px auto 15px;
+    color: #a18a98;
+    font-size: 12px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 22px 13px;
+    }
+
+    .page-navigation {
+        margin-bottom: 30px;
+    }
+
+    .nav-link {
+        padding: 11px 5px;
+        font-size: 11px;
+    }
+
+    .album-header {
+        margin: 20px auto 40px;
+    }
+
+    .memory-timeline::before {
+        left: 12px;
+    }
+
+    .memory-item,
+    .memory-item:nth-child(odd),
+    .memory-item:nth-child(even) {
+        left: 0;
+        width: 100%;
+        margin-bottom: 35px;
+        padding: 0 0 0 35px;
+        text-align: left;
+    }
+
+    .memory-item:nth-child(odd)::before,
+    .memory-item:nth-child(even)::before {
+        right: auto;
+        left: 0;
+    }
+
+    .memory-content h2 {
+        font-size: 22px;
+    }
+
+    .memory-content p {
+        font-size: 12px;
+    }
+
+    .letter-paper {
+        padding: 32px 22px;
+    }
+
+    .letter-paper h2 {
+        font-size: 33px;
+    }
+
+    .letter-content {
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    .little-things-section {
+        padding: 25px 15px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
+}
